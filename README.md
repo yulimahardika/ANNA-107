@@ -70,22 +70,8 @@ https://cdn.aceimg.com/vURpA40sj.mp4
 
 RCTI=========================>
 
-#EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI 
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTINF:-1 tvg-id="RCTI.id" tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI 
 https://astatv.karaa.web.id/api/s/6.m3u8
-
-#EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-origin=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-### https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
-
-#EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#### https://rplus.inisemar.my.id/rcti.m3u8
 
 SCTV=========================>
 
