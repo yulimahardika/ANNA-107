@@ -73,12 +73,14 @@ RCTI=========================>
 #EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI 
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
+https://astatv.karaa.web.id/api/s/6.m3u8
 
 #EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#### https://astatv.karaa.web.id/api/s/6.m3u8
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-origin=https://www.visionplus.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+### https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
 #EXTINF:-1 tvg-logo="https://c.top4top.io/p_3896ehdrb1.png" group-title="📺 || TV NASIONAL || 📺",RCTI
 #EXTVLCOPT:http-user-agent=android-R+
@@ -95,10 +97,8 @@ https://vidsemar.pages.dev/terraluna3/204.mpd
 
 INDOSIAR=========================>
 
-#EXTINF:-1 tvg-logo="https://l.top4top.io/p_3896kzh7h1.png" group-title="📺 || TV NASIONAL || 📺",INDOSIAR 1
-http://royaltv.world:25461/live/M8012/3422/105.m3u8
 
-#EXTINF:-1 tvg-logo="https://l.top4top.io/p_3896kzh7h1.png" group-title="📺 || TV NASIONAL || 📺",INDOSIAR 2
+#EXTINF:-1 tvg-logo="https://l.top4top.io/p_3896kzh7h1.png" group-title="📺 || TV NASIONAL || 📺",INDOSIAR 
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
@@ -171,9 +171,11 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 
 ANTV=========================>
 
-#EXTINF:-1 tvg-logo="https://k.top4top.io/p_3896h8xlr1.png" group-title="📺 || TV NASIONAL || 📺", ANTV 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-http://royaltv.world:25461/live/M8012/3422/106.ts
+#EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://k.top4top.io/p_3896h8xlr1.png" group-title="📺 || TV NASIONAL || 📺", ANTV
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:network-caching=1000
+https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://k.top4top.io/p_3896h8xlr1.png" group-title="📺 || TV NASIONAL || 📺", ANTV 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -199,9 +201,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 GTV=========================>
 
 #EXTINF:-1 tvg-logo="https://f.top4top.io/p_3896pq7go1.png" group-title="📺 || TV NASIONAL || 📺",GTV 
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
+https://astatv.karaa.web.id/api/s/10.m3u8
 
 #EXTINF:-1 tvg-logo="https://f.top4top.io/p_3896pq7go1.png" group-title="📺 || TV NASIONAL || 📺",GTV 
 #EXTVLCOPT:http-user-agent=android-R+
@@ -210,10 +210,8 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
 
 MNC TV=========================>
 
-#EXTINF:-1 tvg-logo="https://i.top4top.io/p_389693t4j1.png" group-title="📺 || TV NASIONAL || 📺",MNC TV
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
+#EXTINF:-1 tvg-id="MNC TV.id" tvg-logo="https://i.top4top.io/p_389693t4j1.png" group-title="📺 || TV NASIONAL || 📺",MNC TV
+https://astatv.karaa.web.id/api/s/9.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.top4top.io/p_389693t4j1.png" group-title="📺 || TV NASIONAL || 📺",MNC TV 
 #EXTVLCOPT:http-user-agent=android-R+
