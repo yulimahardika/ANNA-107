@@ -163,9 +163,6 @@ ANTV=========================>
 #EXTVLCOPT:network-caching=1000
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://k.top4top.io/p_3896h8xlr1.png" group-title="📺 || TV NASIONAL || 📺", ANTV 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-http://ktpremium.site:2095/live/oc100212/88795409/73618.ts
 
 MDTV=========================>
 
@@ -189,20 +186,10 @@ GTV=========================>
 #EXTINF:-1 tvg-logo="https://f.top4top.io/p_3896pq7go1.png" group-title="📺 || TV NASIONAL || 📺",GTV 
 https://astatv.karaa.web.id/api/s/10.m3u8
 
-#EXTINF:-1 tvg-logo="https://f.top4top.io/p_3896pq7go1.png" group-title="📺 || TV NASIONAL || 📺",GTV 
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
-
 MNC TV=========================>
 
 #EXTINF:-1 tvg-id="MNC TV.id" tvg-logo="https://i.top4top.io/p_389693t4j1.png" group-title="📺 || TV NASIONAL || 📺",MNC TV
 https://astatv.karaa.web.id/api/s/9.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.top4top.io/p_389693t4j1.png" group-title="📺 || TV NASIONAL || 📺",MNC TV 
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
 
 TVONE=========================>
 
